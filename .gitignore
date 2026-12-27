@@ -1,0 +1,10 @@
+# Local environment
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Downloaded by install_engine.py (103 MB, over the GitHub file limit)
+engine/
+
+# Built from data/*.tsv on first use
+data/openings.json

@@ -1,0 +1,12 @@
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2024.05.01"]
+[White "alice"]
+[Black "bob"]
+[Result "1-0"]
+[WhiteElo "1200"]
+[BlackElo "1180"]
+[TimeControl "600"]
+[Termination "alice won by checkmate"]
+
+1. e4 {[%clk 0:09:58]} 1... e5 {[%clk 0:09:57]} 2. Nf3 {[%clk 0:09:50]} 2... d6 {[%clk 0:09:50]} 3. d4 {[%clk 0:09:40]} 3... Bg4 {[%clk 0:09:45]} 4. dxe5 {[%clk 0:09:30]} 4... Bxf3 {[%clk 0:09:40]} 5. Qxf3 {[%clk 0:09:28]} 5... dxe5 {[%clk 0:09:38]} 6. Bc4 {[%clk 0:09:20]} 6... Nf6 {[%clk 0:09:30]} 7. Qb3 {[%clk 0:09:00]} 7... Qe7 {[%clk 0:09:00]} 8. Nc3 {[%clk 0:08:50]} 8... c6 {[%clk 0:08:40]} 9. Bg5 {[%clk 0:08:40]} 9... b5 {[%clk 0:08:30]} 10. Nxb5 {[%clk 0:08:00]} 10... cxb5 {[%clk 0:08:20]} 11. Bxb5+ {[%clk 0:07:58]} 11... Nbd7 {[%clk 0:08:10]} 12. O-O-O {[%clk 0:07:40]} 12... Rd8 {[%clk 0:07:50]} 13. Rxd7 {[%clk 0:07:10]} 13... Rxd7 {[%clk 0:07:40]} 14. Rd1 {[%clk 0:07:00]} 14... Qe6 {[%clk 0:07:00]} 15. Bxd7+ {[%clk 0:06:50]} 15... Nxd7 {[%clk 0:06:50]} 16. Qb8+ {[%clk 0:06:00]} 16... Nxb8 {[%clk 0:06:48]} 17. Rd8# {[%clk 0:05:58]} 1-0

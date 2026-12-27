@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chess Explainer</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='27' font-size='30' fill='%236fa8a0'>♞</text></svg>">
+<link rel="stylesheet" href="vendor/chessground.base.css">
+<link rel="stylesheet" href="vendor/chessground.cburnett.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <strong class="brand">Chess Explainer</strong>
+  <span id="gameInfo"></span>
+  <label class="preset">Depth
+    <select id="preset">
+      <option value="quick">Quick</option>
+      <option value="standard" selected>Standard</option>
+      <option value="deep">Deep</option>
+    </select>
+  </label>
+  <button id="openBtn" hidden>Open another game</button>
+</header>
+
+<div id="error" role="alert" hidden></div>
+
+<main id="start">
+  <div id="drop">
+    <h1><span class="mouse">Drop your chess.com game here</span><span class="touch">Open a chess.com game</span></h1>
+    <p>A <b>.pgn</b> file with one or more games. The analysis runs on your own computer.</p>
+    <button id="browse" class="primary">Choose a file</button>
+    <input id="file" type="file" hidden>
+    <details>
+      <summary>Paste the PGN text instead</summary>
+      <textarea id="paste" rows="7" aria-label="PGN text" placeholder="1. e4 e5 2. Nf3 ..."></textarea>
+      <button id="pasteBtn">Analyze</button>
+    </details>
+    <details>
+      <summary>How do I download a game from chess.com?</summary>
+      <p>Open the finished game, click the share icon, choose <b>PGN</b>, then <b>Download</b>.</p>
+    </details>
+  </div>
+</main>
+
+<main id="picker" hidden><h1>Which game?</h1><div id="gameList"></div></main>
+
+<main id="progress" hidden>
+  <h1 id="progressTitle">Analyzing</h1>
+  <progress id="bar" max="1" value="0"></progress>
+  <p id="progressText"></p>
+  <button id="cancel">Cancel</button>
+</main>
+
+<main id="app" hidden>
+  <section id="boardCol" aria-label="Board">
+    <div class="player" id="topPlayer"></div>
+    <div id="boardWrap">
+      <div id="evalBar"><div id="evalFill"></div><span id="evalText"></span></div>
+      <div id="board"></div>
+    </div>
+    <div class="player" id="bottomPlayer"></div>
+    <div id="lineBar" hidden><span id="lineText"></span><button id="backBtn">Back to the game</button></div>
+    <nav id="nav" aria-label="Moves">
+      <button id="first" title="First (Home)" aria-label="First move">«</button>
+      <button id="prev" title="Previous (←)" aria-label="Previous move">‹</button>
+      <button id="next" title="Next (→)" aria-label="Next move">›</button>
+      <button id="last" title="Last (End)" aria-label="Last move">»</button>
+      <button id="nextErr" title="Next key moment (↓)">Next key moment</button>
+      <button id="flip" title="Flip board (F)">Flip</button>
+      <button id="values" aria-pressed="false" title="What each piece is worth in this position">Piece values</button>
+    </nav>
+    <div id="legend"></div>
+    <div id="graph"></div>
+  </section>
+  <section id="explain" aria-label="Explanation" aria-live="polite"></section>
+  <section id="side">
+    <div class="tabs" role="tablist">
+      <button role="tab" id="tabMoves" aria-selected="true" aria-controls="moves">Moves</button>
+      <button role="tab" id="tabReport" aria-selected="false" aria-controls="report">Report</button>
+    </div>
+    <div id="moves" role="tabpanel"></div>
+    <div id="report" role="tabpanel" hidden></div>
+  </section>
+</main>
+<div id="overlay" hidden>Drop to analyze</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
